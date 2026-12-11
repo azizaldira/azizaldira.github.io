@@ -443,6 +443,43 @@ code {
     color: var(--ink);
 }
 
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    min-height: 60px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.avatar-photo {
+    width: 60px;
+    height: 60px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top; /* fokus ke bagian wajah/kepala */
+    display: block;
+}
+
+.avatar-monogram {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
 /* Section Headers */
 .section-head {
     max-width: 44rem;

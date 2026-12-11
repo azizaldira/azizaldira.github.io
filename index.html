@@ -51,13 +51,6 @@
                     </div>
                     <h1>Muhammad Aziz Aldira</h1>
                     <p class="hero-role">System Analyst &amp; Web Frontend Developer</p>
-                    <p class="hero-lead">
-                        Lulusan <strong>S1 Sistem Informasi — Telkom University (Jakarta Campus)</strong> dengan
-                        sertifikasi kompetensi <strong>BNSP Analis Sistem</strong> dan pengalaman magang sebagai
-                        <strong>Web Frontend Intern</strong> di <strong>PT Educa Sisfomedia Indonesia (Educa
-                            Studio)</strong>. Berfokus menerjemahkan kebutuhan bisnis menjadi arsitektur sistem,
-                        pemodelan data, dan antarmuka web yang terstruktur.
-                    </p>
                     <div class="hero-actions">
                         <a href="#portofolio" class="btn btn-primary">
                             <span>Lihat Portofolio</span>
@@ -89,8 +82,16 @@
 
                 <aside class="hero-card" aria-label="Ringkasan kredensial">
                     <div class="profile-header">
-                        <div class="avatar-monogram" aria-hidden="true">
-                            <span>MAA</span>
+                        <div class="avatar-wrapper">
+                            <img
+                                src="./assets/test-broken.jpg"
+                                alt="Foto profil MAA"
+                                class="avatar-photo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            />
+                            <div class="avatar-monogram" aria-hidden="true" style="display: none;">
+                                <span>MAA</span>
+                            </div>
                         </div>
                         <div>
                             <h2>Profil Ringkas</h2>
@@ -170,7 +171,7 @@
                         <p>Berpengalaman sebagai Web Frontend Intern di Educa Studio dalam membangun antarmuka web yang
                             bersih, responsif, dan terstruktur dengan perhatian pada pengalaman pengguna.</p>
                         <div class="tag-row">
-                            <span>HTML5 &amp; CSS3</span>
+                            <span>React</span>
                             <span>JavaScript</span>
                             <span>Responsive UI</span>
                             <span>Blade / Laravel UI</span>
@@ -261,10 +262,6 @@
                         </div>
                         <h3>S1 Sistem Informasi</h3>
                         <p class="history-org">Telkom University — Jakarta Campus</p>
-                        <p class="history-detail">
-                            Mempelajari analisis proses bisnis, rekayasa sistem informasi, pemodelan basis data
-                            relasional, arsitektur perangkat lunak, dan pengembangan aplikasi web.
-                        </p>
                     </article>
 
                     <article class="history-card">
@@ -274,10 +271,6 @@
                         </div>
                         <h3>Analis Sistem (System Analyst)</h3>
                         <p class="history-org">Badan Nasional Sertifikasi Profesi (BNSP)</p>
-                        <p class="history-detail">
-                            Tersertifikasi kompeten dalam analisis kebutuhan sistem, pemodelan use case &amp; alur
-                            proses, perancangan struktur data (ERD), dan spesifikasi sistem informasi.
-                        </p>
                     </article>
 
                     <article class="history-card">
@@ -287,10 +280,6 @@
                         </div>
                         <h3>Web Frontend Intern</h3>
                         <p class="history-org">PT Educa Sisfomedia Indonesia (Educa Studio)</p>
-                        <p class="history-detail">
-                            Mengembangkan dan menyempurnakan tampilan antarmuka web yang responsif, konsisten, serta
-                            mudah digunakan dalam lingkungan pengembangan produk digital.
-                        </p>
                     </article>
                 </div>
             </div>
@@ -320,13 +309,9 @@
                         </h3>
 
                         <p class="project-summary">
-                            Aplikasi web operasional penitipan motor yang mengubah pencatatan buku manual menjadi sistem
-                            terintegrasi. Sistem mencatat kendaraan masuk dengan validasi plat nomor Indonesia,
-                            menerbitkan karcis PDF <br> ber-QR code, menghitung durasi dan tarif bertingkat di sisi
-                            server <br> (6 jam pertama, per jam, menginap, dan denda karcis hilang), memantau kapasitas
-                            slot secara
-                            real-time, memproses pembayaran Tunai maupun QRIS (Midtrans Snap), serta menyajikan laporan
-                            bagi pemilik usaha.
+                            Aplikasi web operasional penitipan motor terintegrasi yang menggantikan pencatatan manual dengan validasi plat nomor Indonesia, 
+                            karcis PDF ber-QR code, perhitungan tarif bertingkat otomatis di server (6 jam pertama, per jam, menginap, dan denda karcis hilang), 
+                            pemantauan slot real-time, pembayaran Tunai/QRIS (Midtrans Snap), serta laporan pemilik usaha.
                         </p>
 
                         <div class="project-highlights">
@@ -507,7 +492,7 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 <strong>Muhammad Aziz Aldira</strong>. Dibangun dengan <span
-                    class="footer-js">JavaScript</span>.</p>
+                    class="footer-css" style="color: #0284c7 !important; font-weight: 600;">Vanila CSS</span>.</p>
             <a href="#beranda" class="back-top" aria-label="Kembali ke atas">
                 <span>Kembali ke atas</span>
                 <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
