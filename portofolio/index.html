@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portofolio Muhammad Aziz Aldira — BNSP Certified System Analyst, Lulusan S1 Sistem Informasi Telkom University Jakarta, dan Web Frontend Developer.">
+    <title>Muhammad Aziz Aldira — System Analyst &amp; Web Frontend Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="beranda">
+    <!-- Header Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a class="brand" href="#beranda" aria-label="Beranda Muhammad Aziz Aldira">
+                <span class="brand-mark" aria-hidden="true">MA</span>
+                <span class="brand-text">azizaldira</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Buka menu navigasi">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Navigasi utama">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#tentang" class="nav-link">Tentang Saya</a>
+                <a href="#riwayat" class="nav-link">Pendidikan &amp; Pengalaman</a>
+                <a href="#portofolio" class="nav-link">Portofolio</a>
+                <a href="#kontak" class="nav-link nav-cta">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section-pad">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="badge-dot" aria-hidden="true"></span>
+                        <span>BNSP Certified · Analis Sistem (System Analyst)</span>
+                    </div>
+                    <h1>Muhammad Aziz Aldira</h1>
+                    <p class="hero-role">System Analyst &amp; Web Frontend Developer</p>
+                    <p class="hero-lead">
+                        Lulusan <strong>S1 Sistem Informasi — Telkom University (Jakarta Campus)</strong> dengan
+                        sertifikasi kompetensi <strong>BNSP Analis Sistem</strong> dan pengalaman magang sebagai
+                        <strong>Web Frontend Intern</strong> di <strong>PT Educa Sisfomedia Indonesia (Educa
+                            Studio)</strong>. Berfokus menerjemahkan kebutuhan bisnis menjadi arsitektur sistem,
+                        pemodelan data, dan antarmuka web yang terstruktur.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#portofolio" class="btn btn-primary">
+                            <span>Lihat Portofolio</span>
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#kontak" class="btn btn-outline">
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                            <span>Mari Terkoneksi</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials" aria-label="Tautan profil profesional">
+                        <a href="https://www.linkedin.com/in/azizaldira" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn Muhammad Aziz Aldira">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/azizaldira" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub Muhammad Aziz Aldira">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.instagram.com/azizaldira" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram Muhammad Aziz Aldira">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="Ringkasan kredensial">
+                    <div class="profile-header">
+                        <div class="avatar-monogram" aria-hidden="true">
+                            <span>MAA</span>
+                        </div>
+                        <div>
+                            <h2>Profil Ringkas</h2>
+                            <p class="profile-sub">System Analysis · Frontend Developer</p>
+                        </div>
+                    </div>
+                    <ul class="credential-list">
+                        <li>
+                            <span class="cred-icon cred-blue" aria-hidden="true"><i
+                                    class="fa-solid fa-certificate"></i></span>
+                            <div>
+                                <strong>Sertifikasi BNSP</strong>
+                                <span>Analis Sistem (System Analyst)</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="cred-icon cred-red" aria-hidden="true"><i
+                                    class="fa-solid fa-graduation-cap"></i></span>
+                            <div>
+                                <strong>S1 Sistem Informasi</strong>
+                                <span>Telkom University — Jakarta Campus</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="cred-icon cred-orange" aria-hidden="true"><i
+                                    class="fa-solid fa-laptop-code"></i></span>
+                            <div>
+                                <strong>Web Frontend Intern</strong>
+                                <span>PT Educa Sisfomedia Indonesia (Educa Studio)</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="profile-metrics">
+                        <div class="metric-box">
+                            <span class="metric-label">Fokus Utama</span>
+                            <strong>System Design &amp; UI</strong>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Domisili</span>
+                            <strong>Jakarta, Indonesia</strong>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- About & Competencies -->
+        <section class="about section-pad reveal" id="tentang">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Tentang Saya</span>
+                    <h2>Menjembatani Analisis Sistem &amp; Implementasi Web</h2>
+                    <p class="section-desc">
+                        Latar belakang Sistem Informasi dan sertifikasi BNSP Analis Sistem membentuk cara kerja yang
+                        sistematis. Mulai dari pemetaan masalah pengguna, perancangan Use Case &amp; ERD, hingga
+                        eksekusi tampilan website yang responsif.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <article class="pillar-card">
+                        <div class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>System Analysis &amp; Modeling</h3>
+                        <p>Identifikasi kebutuhan aktor, penyusunan Use Case Diagram, perancangan Entity Relationship
+                            Diagram (ERD), dan pemetaan User Journey yang selaras dengan alur bisnis nyata.</p>
+                        <div class="tag-row">
+                            <span>Use Case</span>
+                            <span>ERD</span>
+                            <span>User Journey</span>
+                            <span>Requirement Traceability</span>
+                        </div>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+                        <h3>Web Frontend Development</h3>
+                        <p>Berpengalaman sebagai Web Frontend Intern di Educa Studio dalam membangun antarmuka web yang
+                            bersih, responsif, dan terstruktur dengan perhatian pada pengalaman pengguna.</p>
+                        <div class="tag-row">
+                            <span>HTML5 &amp; CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive UI</span>
+                            <span>Blade / Laravel UI</span>
+                        </div>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></div>
+                        <h3>Backend &amp; System Integration</h3>
+                        <p>Mengimplementasikan rancangan sistem ke aplikasi web fungsional dengan validasi sisi server,
+                            manajemen hak akses berbasis peran, basis data relasional, dan integrasi pembayaran.</p>
+                        <div class="tag-row">
+                            <span>Laravel 13</span>
+                            <span>PHP 8.3</span>
+                            <span>MySQL</span>
+                            <span>Midtrans QRIS</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education, Certification & Experience (Dark Showcase + Grayscale-to-Color Logos) -->
+        <section class="credentials-band section-pad reveal" id="riwayat">
+            <div class="container">
+                <div class="section-head centered light-head">
+                    <span class="eyebrow eyebrow-light">Pendidikan, Sertifikasi &amp; Pengalaman</span>
+                    <h2>Riwayat Pendidikan &amp; Pengalaman</h2>
+                    <p class="section-desc light-desc">
+                        Institusi pendidikan, lembaga sertifikasi profesi, serta perusahaan tempat saya belajar dan
+                        berkontribusi.
+                    </p>
+                </div>
+
+                <!-- Interactive Grayscale-to-Color Logo Strip -->
+                <div class="logo-showcase" aria-label="Logo institusi dan perusahaan">
+                    <div class="logo-item" title="Telkom University - Jakarta Campus">
+                        <div class="logo-card">
+                            <img src="assets/Logo Vertikal Telkom University.png"
+                                alt="Logo Telkom University Jakarta Campus">
+                        </div>
+                        <span class="logo-caption">Telkom University</span>
+                    </div>
+
+                    <div class="logo-item" title="BNSP — Sertifikasi Analis Sistem">
+                        <div class="logo-card">
+                            <svg class="bnsp-emblem" viewBox="0 0 140 120" role="img"
+                                aria-label="Emblem Sertifikasi BNSP Analis Sistem">
+                                <defs>
+                                    <linearGradient id="bnspShield" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#dc2626" />
+                                        <stop offset="100%" stop-color="#991b1b" />
+                                    </linearGradient>
+                                    <linearGradient id="bnspGold" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#f59e0b" />
+                                        <stop offset="100%" stop-color="#d97706" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M70 10 L116 26 V58 C116 86 96 103 70 112 C44 103 24 86 24 58 V26 Z"
+                                    fill="url(#bnspShield)" />
+                                <path d="M70 18 L108 31 V57 C108 80 91 95 70 103 C49 95 32 80 32 57 V31 Z" fill="none"
+                                    stroke="url(#bnspGold)" stroke-width="3" />
+                                <text x="70" y="56" text-anchor="middle" fill="#ffffff"
+                                    font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22"
+                                    letter-spacing="1">BNSP</text>
+                                <rect x="40" y="66" width="60" height="18" rx="4" fill="#fbbf24" />
+                                <text x="70" y="79" text-anchor="middle" fill="#78350f" font-family="Inter, sans-serif"
+                                    font-weight="700" font-size="9.5">ANALIS SISTEM</text>
+                            </svg>
+                        </div>
+                        <span class="logo-caption">BNSP Analis Sistem</span>
+                    </div>
+
+                    <div class="logo-item" title="PT Educa Sisfomedia Indonesia (Educa Studio)">
+                        <div class="logo-card">
+                            <img src="assets/02-ES-Colored.png" alt="Logo PT Educa Sisfomedia Indonesia (Educa Studio)">
+                        </div>
+                        <span class="logo-caption">Educa Studio</span>
+                    </div>
+                </div>
+
+                <!-- Structured Experience & Education Cards -->
+                <div class="history-grid">
+                    <article class="history-card">
+                        <div class="history-top">
+                            <span class="history-type type-edu">Pendidikan</span>
+                            <span class="history-meta">Sarjana (S1)</span>
+                        </div>
+                        <h3>S1 Sistem Informasi</h3>
+                        <p class="history-org">Telkom University — Jakarta Campus</p>
+                        <p class="history-detail">
+                            Mempelajari analisis proses bisnis, rekayasa sistem informasi, pemodelan basis data
+                            relasional, arsitektur perangkat lunak, dan pengembangan aplikasi web.
+                        </p>
+                    </article>
+
+                    <article class="history-card">
+                        <div class="history-top">
+                            <span class="history-type type-cert">Sertifikasi Kompetensi</span>
+                            <span class="history-meta">Nasional · BNSP</span>
+                        </div>
+                        <h3>Analis Sistem (System Analyst)</h3>
+                        <p class="history-org">Badan Nasional Sertifikasi Profesi (BNSP)</p>
+                        <p class="history-detail">
+                            Tersertifikasi kompeten dalam analisis kebutuhan sistem, pemodelan use case &amp; alur
+                            proses, perancangan struktur data (ERD), dan spesifikasi sistem informasi.
+                        </p>
+                    </article>
+
+                    <article class="history-card">
+                        <div class="history-top">
+                            <span class="history-type type-work">Pengalaman Magang</span>
+                            <span class="history-meta">Internship</span>
+                        </div>
+                        <h3>Web Frontend Intern</h3>
+                        <p class="history-org">PT Educa Sisfomedia Indonesia (Educa Studio)</p>
+                        <p class="history-detail">
+                            Mengembangkan dan menyempurnakan tampilan antarmuka web yang responsif, konsisten, serta
+                            mudah digunakan dalam lingkungan pengembangan produk digital.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Featured Project Section -->
+        <section class="portfolio section-pad reveal" id="portofolio">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Portofolio Pilihan</span>
+                    <h2>Studi Kasus &amp; Project</h2>
+                    <p class="section-desc">
+                        Ringkasan proyek yang dirancang dari analisis masalah lapangan <br> hingga implementasi sistem
+                        web
+                        siap pakai.
+                    </p>
+                </div>
+
+                <article class="project-showcase">
+                    <div class="project-info">
+                        <div class="project-badges">
+                            <span class="pill-primary">Featured Project</span>
+                            <span class="pill-neutral">System Analyst &amp; Full-Stack</span>
+                        </div>
+
+                        <h3>Sistem Informasi Manajemen Parkir <span class="project-subtitle">(Penitipan Parde's)</span>
+                        </h3>
+
+                        <p class="project-summary">
+                            Aplikasi web operasional penitipan motor yang mengubah pencatatan buku manual menjadi sistem
+                            terintegrasi. Sistem mencatat kendaraan masuk dengan validasi plat nomor Indonesia,
+                            menerbitkan karcis PDF <br> ber-QR code, menghitung durasi dan tarif bertingkat di sisi
+                            server <br> (6 jam pertama, per jam, menginap, dan denda karcis hilang), memantau kapasitas
+                            slot secara
+                            real-time, memproses pembayaran Tunai maupun QRIS (Midtrans Snap), serta menyajikan laporan
+                            bagi pemilik usaha.
+                        </p>
+
+                        <div class="project-highlights">
+                            <div>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                                <span>Pemisahan peran <strong>Petugas</strong> &amp; <strong>Pemilik Usaha</strong> di
+                                    sisi server</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                                <span>Scan kamera QR, unggah gambar QR, atau pencarian plat manual</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                                <span>Peringatan kapasitas &ge;80% &amp; ekspor laporan PDF / CSV</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-stack" aria-label="Teknologi yang digunakan">
+                            <span>Laravel 13</span>
+                            <span>PHP 8.3</span>
+                            <span>MySQL</span>
+                            <span>Midtrans QRIS</span>
+                            <span>DomPDF &amp; QR</span>
+                            <span>Chart.js</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <button type="button" class="btn btn-primary" id="open-project-detail">
+                                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                                <span>Lihat Detail Project</span>
+                            </button>
+                            <a href="https://parkirpardes.wuaze.com/" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline">
+                                <i class="fa-brands" aria-hidden="true"></i>
+                                <span>Link Project</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square icon-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Gambar Motion untuk Gambaran -->
+                    <div class="project-motion-wrap" aria-label="Animasi gambaran alur sistem manajemen parkir">
+                        <div class="motion-toolbar">
+                            <div class="motion-dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="motion-title">Simulasi Alur Operasional · Penitipan Parde's</span>
+                            <span class="motion-live"><span class="live-dot" aria-hidden="true"></span> Motion</span>
+                        </div>
+
+                        <div class="motion-stage">
+                            <!-- Animated Flip: Buku Manual -> Karcis & Tarif Sistem -->
+                            <div class="motion-top-row">
+                                <div class="motion-flip">
+                                    <div class="m-book" aria-hidden="true">
+                                        <span class="m-tag m-tag-warn">Buku Catatan Manual</span>
+                                        <div class="m-notebook">
+                                            <p>B 4821 masuk 08.15</p>
+                                            <p>keluar? hitung tarif manual</p>
+                                            <p class="m-strike">coret — rawan selisih</p>
+                                        </div>
+                                    </div>
+                                    <div class="m-chip">Tarif &amp; Slot Dihitung Sistem</div>
+                                    <div class="m-slip" aria-hidden="true">
+                                        <div class="m-slip-head">
+                                            <span>KARCIS QR · TIX-20261211</span>
+                                            <i class="fa-solid fa-qrcode"></i>
+                                        </div>
+                                        <div class="m-slip-row"><span>Plat Nomor</span><strong>B 4821 KDS</strong></div>
+                                        <div class="m-slip-row"><span>Golongan</span><strong>Golongan II</strong></div>
+                                        <div class="m-slip-row"><span>Tarif Otomatis</span><strong>Rp 6.000</strong>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Animated Lane & Parking Bays -->
+                                <div class="motion-lot">
+                                    <div class="m-lane" aria-hidden="true">
+                                        <div class="m-bike">
+                                            <svg viewBox="0 0 72 64" width="60" height="52" role="img"
+                                                aria-label="Ilustrasi motor bergerak">
+                                                <circle cx="18" cy="46" r="9" fill="#0f172a" />
+                                                <circle cx="54" cy="46" r="9" fill="#0f172a" />
+                                                <circle cx="18" cy="46" r="3.5" fill="#e2e8f0" />
+                                                <circle cx="54" cy="46" r="3.5" fill="#e2e8f0" />
+                                                <path d="M16 44 L30 28 H46 L58 44" fill="none" stroke="#2563eb"
+                                                    stroke-width="4" stroke-linejoin="round" />
+                                                <path d="M34 28 L30 18 H42" fill="none" stroke="#1e3a8a"
+                                                    stroke-width="3" stroke-linecap="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="m-bays" aria-hidden="true">
+                                        <div class="m-bay taken">B 1102</div>
+                                        <div class="m-bay m-bay-active">
+                                            <span class="m-empty">kosong</span>
+                                            <span class="m-plate">B 4821</span>
+                                        </div>
+                                        <div class="m-bay">kosong</div>
+                                        <div class="m-bay taken">T 2290</div>
+                                    </div>
+                                    <div class="m-meter">
+                                        <div class="m-meter-label">
+                                            <span>Okupansi Garasi</span>
+                                            <span>80% · Peringatan Aktif</span>
+                                        </div>
+                                        <div class="m-track">
+                                            <div class="m-fill"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Motion Beats Caption -->
+                            <ol class="motion-beats">
+                                <li><strong>1. Masuk:</strong> Validasi plat &amp; cegah duplikasi</li>
+                                <li><strong>2. Karcis QR:</strong> Slot terpakai otomatis</li>
+                                <li><strong>3. Keluar:</strong> Scan QR, bayar Tunai/QRIS</li>
+                            </ol>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-pad reveal" id="kontak">
+            <div class="container">
+                <div class="contact-card">
+                    <span class="eyebrow">Kontak</span>
+                    <h2>Mari Terkoneksi &amp; Berkolaborasi</h2>
+                    <p class="contact-desc">
+                        Terbuka untuk peluang di bidang <strong>System Analyst</strong>, <strong>Business/IT
+                            Analyst</strong>, maupun <strong>Web Frontend Developer</strong>. Silakan hubungi melalui
+                        kanal berikut.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:ctcazizforwork@gmail.com" class="contact-item">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <small>Email</small>
+                                <strong>ctcazizforwork@gmail.com</strong>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/azizaldira" target="_blank" rel="noopener noreferrer"
+                            class="contact-item">
+                            <span class="contact-icon" aria-hidden="true"><i
+                                    class="fa-brands fa-linkedin-in"></i></span>
+                            <div>
+                                <small>LinkedIn</small>
+                                <strong>linkedin.com/in/azizaldira</strong>
+                            </div>
+                        </a>
+                        <a href="https://github.com/azizaldira" target="_blank" rel="noopener noreferrer"
+                            class="contact-item">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span>
+                            <div>
+                                <small>GitHub</small>
+                                <strong>github.com/azizaldira</strong>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/azizaldira" target="_blank" rel="noopener noreferrer"
+                            class="contact-item">
+                            <span class="contact-icon" aria-hidden="true"><i class="fa-brands fa-instagram"></i></span>
+                            <div>
+                                <small>Instagram</small>
+                                <strong>@azizaldira</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 <strong>Muhammad Aziz Aldira</strong>. Dibangun dengan <span
+                    class="footer-js">JavaScript</span>.</p>
+            <a href="#beranda" class="back-top" aria-label="Kembali ke atas">
+                <span>Kembali ke atas</span>
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal (SS Fitur, Use Case, ERD, User Journey) -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-dialog">
+            <header class="modal-header">
+                <div>
+                    <span class="modal-eyebrow">Detail Arsitektur &amp; Fitur Project</span>
+                    <h2 id="modal-title">Sistem Informasi Manajemen Parkir — Penitipan Parde's</h2>
+                </div>
+                <div class="modal-header-actions">
+                    <a href="https://github.com/azizaldira/Pardes-Motorcycle-Parking" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span>GitHub Repo</span>
+                    </a>
+                    <button type="button" class="modal-close" id="close-project-detail"
+                        aria-label="Tutup detail project">
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Detail Tabs -->
+            <div class="modal-tabs" role="tablist" aria-label="Detail dokumentasi project">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-fitur"
+                    id="tab-fitur" data-tab="fitur">
+                    <i class="fa-regular fa-images" aria-hidden="true"></i>
+                    <span>SS Fitur (7)</span>
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-usecase"
+                    id="tab-usecase" data-tab="usecase">
+                    <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+                    <span>Use Case Diagram</span>
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-erd"
+                    id="tab-erd" data-tab="erd">
+                    <i class="fa-solid fa-database" aria-hidden="true"></i>
+                    <span>ERD &amp; Skema Data</span>
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-journey"
+                    id="tab-journey" data-tab="journey">
+                    <i class="fa-solid fa-route" aria-hidden="true"></i>
+                    <span>User Journey</span>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <!-- TAB 1: SS FITUR -->
+                <section class="tab-panel active" id="panel-fitur" role="tabpanel" aria-labelledby="tab-fitur">
+                    <div class="panel-intro">
+                        <h3>Tangkapan Layar Fitur Aplikasi</h3>
+                        <p>Klik gambar mana saja untuk memperbesar tampilan antarmuka operasional untuk peran
+                            <strong>Petugas</strong> dan <strong>Pemilik Usaha (Admin)</strong>.
+                        </p>
+                    </div>
+                    <div class="ss-grid">
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-dashboard.png"
+                                data-lightbox-title="Dashboard Okupansi &amp; Peringatan Kapasitas"
+                                data-lightbox-desc="Menampilkan tingkat keterisian slot parkir secara real-time beserta peringatan otomatis saat garasi mencapai ambang kapasitas ≥80%.">
+                                <img src="assets/ss-dashboard.png" alt="Screenshot Dashboard Kapasitas Slot Parkir"
+                                    loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-all">Petugas &amp; Pemilik</span>
+                                <h4>Dashboard Okupansi Real-Time</h4>
+                                <p>Ringkasan total kapasitas, slot terisi, sisa slot tersedia, dan peringatan kapasitas
+                                    saat area hampir penuh.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-kendaraan-masuk.png"
+                                data-lightbox-title="Input Kendaraan Masuk"
+                                data-lightbox-desc="Validasi format plat nomor Indonesia, pemilihan golongan motor untuk alokasi slot otomatis, dan penguncian data jam masuk &amp; petugas.">
+                                <img src="assets/ss-kendaraan-masuk.png" alt="Screenshot Input Kendaraan Masuk"
+                                    loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-staff">Petugas</span>
+                                <h4>Input Kendaraan Masuk</h4>
+                                <p>Validasi format plat Indonesia, cegah plat ganda, pilih golongan motor, lalu
+                                    terbitkan karcis PDF ber-QR code.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-kendaraan-keluar.png"
+                                data-lightbox-title="Proses Kendaraan Keluar &amp; Pembayaran"
+                                data-lightbox-desc="Mendukung 3 metode pencarian kendaraan: Scan Kamera QR, Upload Gambar QR, atau Input Manual Plat Nomor sebelum kalkulasi tarif otomatis.">
+                                <img src="assets/ss-kendaraan-keluar.png" alt="Screenshot Kendaraan Keluar"
+                                    loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-staff">Petugas</span>
+                                <h4>Kendaraan Keluar &amp; Scan QR</h4>
+                                <p>Pencarian lewat kamera QR, unggah gambar QR, atau plat manual. Mendukung pembayaran
+                                    Tunai &amp; QRIS (Midtrans).</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-laporan.png"
+                                data-lightbox-title="Laporan Operasional &amp; Jam Ramai"
+                                data-lightbox-desc="Statistik pendapatan (parkir + denda), total motor masuk/keluar, grafik Chart.js jam tersibuk per jam, serta filter periode &amp; ekspor PDF/CSV.">
+                                <img src="assets/ss-laporan.png"
+                                    alt="Screenshot Laporan Operasional dan Grafik Jam Ramai" loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-admin">Pemilik Usaha</span>
+                                <h4>Laporan &amp; Grafik Jam Ramai</h4>
+                                <p>Pantau pendapatan, perbandingan jam masuk &amp; keluar per periode
+                                    (hari/minggu/bulan/tahun), dan ekspor PDF/CSV.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-mengatur-tarif.png"
+                                data-lightbox-title="Pengaturan Tarif Parkir per Golongan"
+                                data-lightbox-desc="Konfigurasi tarif 6 jam pertama, tarif per jam berikut, tarif menginap, serta denda kehilangan karcis untuk Golongan I, II, dan III.">
+                                <img src="assets/ss-mengatur-tarif.png"
+                                    alt="Screenshot Pengaturan Tarif Parkir per Golongan" loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-admin">Pemilik Usaha</span>
+                                <h4>Pengaturan Tarif per Golongan</h4>
+                                <p>Atur tarif 6 jam pertama, per jam berikutnya, menginap, dan denda karcis hilang
+                                    berdasarkan Golongan I–III.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="ss-card">
+                            <button type="button" class="ss-thumb" data-lightbox-src="assets/ss-manajemen-akun.png"
+                                data-lightbox-title="Manajemen Akun &amp; Hak Akses"
+                                data-lightbox-desc="Pengelolaan akun Petugas dan Pemilik Usaha beserta fitur tambah akun, ubah data, dan nonaktifkan akun petugas.">
+                                <img src="assets/ss-manajemen-akun.png" alt="Screenshot Manajemen Akun" loading="lazy">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Perbesar</span>
+                            </button>
+                            <figcaption>
+                                <span class="ss-role role-admin">Pemilik Usaha</span>
+                                <h4>Manajemen Akun &amp; Peran</h4>
+                                <p>Kelola akun petugas dan pemilik dengan kontrol aktivasi/nonaktif akun serta otorisasi
+                                    terpisah di server.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- TAB 2: USE CASE DIAGRAM -->
+                <section class="tab-panel" id="panel-usecase" role="tabpanel" aria-labelledby="tab-usecase" hidden>
+                    <div class="panel-intro">
+                        <h3>Use Case Diagram — Sistem Manajemen Parkir</h3>
+                        <p>Pemodelan kebutuhan fungsional antara dua aktor utama (<strong>Petugas</strong> dan
+                            <strong>Pemilik Usaha</strong>) beserta relasi <code>&lt;&lt;include&gt;&gt;</code> dan
+                            <code>&lt;&lt;extend&gt;&gt;</code>.
+                        </p>
+                    </div>
+
+                    <div class="diagram-layout">
+                        <div class="diagram-frame">
+                            <button type="button" class="diagram-zoom-btn"
+                                data-lightbox-src="assets/usecase-diagram.jpg"
+                                data-lightbox-title="Use Case Diagram — Sistem Manajemen Parkir"
+                                data-lightbox-desc="Diagram use case lengkap yang memetakan interaksi aktor Petugas dan Pemilik Usaha pada sistem.">
+                                <img src="assets/usecase-diagram.jpg" alt="Use Case Diagram Sistem Manajemen Parkir">
+                                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"
+                                        aria-hidden="true"></i> Klik untuk perbesar gambar</span>
+                            </button>
+                        </div>
+
+                        <div class="diagram-notes">
+                            <div class="note-card">
+                                <h4><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Aktor: Petugas (Staff)</h4>
+                                <ul>
+                                    <li><strong>Login &amp; Dashboard:</strong> Masuk sistem dan memantau okupansi slot.
+                                    </li>
+                                    <li><strong>Mencatat Kendaraan Masuk:</strong> <code>&lt;&lt;include&gt;&gt;</code>
+                                        <em>Cetak Karcis</em> ber-QR code.
+                                    </li>
+                                    <li><strong>Memproses Kendaraan Keluar:</strong>
+                                        <code>&lt;&lt;include&gt;&gt;</code> <em>Scan QR Code</em>, serta
+                                        <code>&lt;&lt;extend&gt;&gt;</code> <em>Menambahkan Denda Kehilangan Karcis</em>
+                                        bila karcis hilang.
+                                    </li>
+                                    <li><strong>Mencari Data Kendaraan &amp; Mengedit Akun Pribadi.</strong></li>
+                                </ul>
+                            </div>
+
+                            <div class="note-card">
+                                <h4><i class="fa-solid fa-user-shield" aria-hidden="true"></i> Aktor: Pemilik Usaha
+                                    (Admin)</h4>
+                                <ul>
+                                    <li><strong>Melihat Dashboard &amp; Laporan:</strong> Pantau okupansi, jam ramai,
+                                        serta pendapatan.</li>
+                                    <li><strong>Mengatur Tarif &amp; Kapasitas:</strong> Kelola tarif per golongan,
+                                        jenis motor, dan kapasitas slot.</li>
+                                    <li><strong>Membuat Akun:</strong> <code>&lt;&lt;extend&gt;&gt;</code> <em>Mengedit
+                                            Akun</em> &amp; <em>Menonaktifkan Akun</em> petugas.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 3: ERD -->
+                <section class="tab-panel" id="panel-erd" role="tabpanel" aria-labelledby="tab-erd" hidden>
+                    <div class="panel-intro">
+                        <h3>Entity Relationship Diagram (ERD — Chen Notation)</h3>
+                        <p>Pemodelan konseptual basis data menggunakan <strong>Chen Notation</strong> (entitas persegi
+                            panjang, relasi belah ketupat dengan kardinalitas <code>1 : N</code>, serta atribut oval
+                            dengan primary key bergaris bawah) sesuai skema aktual Laravel/MySQL.</p>
+                    </div>
+
+                    <div class="diagram-frame">
+                        <button type="button" class="diagram-zoom-btn" data-lightbox-src="assets/erd-chen.jpg"
+                            data-lightbox-title="ERD Chen Notation — Sistem Informasi Manajemen Parkir"
+                            data-lightbox-desc="Diagram ERD menggunakan Chen Notation yang memetakan 6 entitas utama (users, parking_transactions, vehicle_types, tariffs, parking_slots, business_settings) beserta relasi dan kardinalitasnya.">
+                            <img src="assets/erd-chen.jpg"
+                                alt="ERD Chen Notation Sistem Informasi Manajemen Parkir Penitipan Parde's">
+                            <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i>
+                                Klik untuk perbesar gambar</span>
+                        </button>
+                    </div>
+
+                    <div class="erd-summary-grid">
+                        <div class="note-card">
+                            <h4><i class="fa-solid fa-link" aria-hidden="true"></i> Relasi Utama</h4>
+                            <p>Setiap transaksi di <code>parking_transactions</code> mencatat
+                                <code>entry_user_id</code>, <code>exit_user_id</code>, dan <code>cancelled_by</code>
+                                yang merujuk ke <code>users.id</code> untuk akuntabilitas shift petugas.
+                            </p>
+                        </div>
+                        <div class="note-card">
+                            <h4><i class="fa-solid fa-calculator" aria-hidden="true"></i> Konsistensi Tarif &amp; Slot
+                            </h4>
+                            <p><code>vehicle_types</code> menentukan konsumsi <code>slot_required</code> (1–3 slot) dan
+                                terhubung ke <code>tariffs</code> lewat <code>category</code> golongan, sehingga
+                                perhitungan tarif berlangsung konsisten di server.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 4: USER JOURNEY -->
+                <section class="tab-panel" id="panel-journey" role="tabpanel" aria-labelledby="tab-journey" hidden>
+                    <div class="panel-intro">
+                        <h3>User Journey — Alur Operasional &amp; Tata Kelola</h3>
+                        <p>Pemetaan perjalanan pengguna untuk <strong>Petugas Lapangan</strong> (operasional harian) dan
+                            <strong>Pemilik Usaha</strong> (monitoring &amp; kebijakan tarif).
+                        </p>
+                    </div>
+
+                    <div class="journey-section">
+                        <h4 class="journey-persona"><span class="persona-badge role-staff">Journey 1</span> Petugas
+                            Parkir — Penanganan Motor Masuk hingga Keluar</h4>
+                        <div class="journey-track">
+                            <article class="j-step">
+                                <span class="j-num">01</span>
+                                <h5>Motor Tiba &amp; Cek Kapasitas</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Dashboard &amp; Input Masuk</p>
+                                <p>Petugas melihat indikator sisa slot (dengan peringatan bila &ge;80%), lalu mengetik
+                                    plat nomor Indonesia dan memilih golongan motor.</p>
+                                <span class="j-value">Cegah plat ganda saat masih parkir</span>
+                            </article>
+
+                            <article class="j-step">
+                                <span class="j-num">02</span>
+                                <h5>Terbit Karcis PDF + QR</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Cetak Karcis DomPDF</p>
+                                <p>Sistem mengunci waktu masuk di server, mengurangi sisa slot sesuai golongan, dan
+                                    mencetak karcis dengan nomor tiket &amp; QR unik.</p>
+                                <span class="j-value">Tidak ada tulisan tangan / selisih jam</span>
+                            </article>
+
+                            <article class="j-step">
+                                <span class="j-num">03</span>
+                                <h5>Identifikasi Saat Keluar</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Kamera QR / Upload / Plat</p>
+                                <p>Saat pengendara mengambil motor, petugas memindai QR karcis lewat kamera, unggah foto
+                                    QR, atau cari plat nomor manual.</p>
+                                <span class="j-value">Pencarian cepat &amp; fleksibel</span>
+                            </article>
+
+                            <article class="j-step">
+                                <span class="j-num">04</span>
+                                <h5>Kalkulasi, Bayar &amp; Struk</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Checkout &amp; Midtrans QRIS</p>
+                                <p>Server menghitung durasi, tarif golongan, &amp; denda karcis hilang (jika ada). Bayar
+                                    Tunai/QRIS, cetak struk, dan slot otomatis kembali.</p>
+                                <span class="j-value">Tarif akurat tanpa hitungan manual</span>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="journey-section">
+                        <h4 class="journey-persona"><span class="persona-badge role-admin">Journey 2</span> Pemilik
+                            Usaha (Admin) — Pengaturan Kebijakan &amp; Evaluasi</h4>
+                        <div class="journey-track journey-track-3">
+                            <article class="j-step">
+                                <span class="j-num">01</span>
+                                <h5>Konfigurasi Aturan Usaha</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Tarif, Slot &amp; Identitas</p>
+                                <p>Pemilik menetapkan nama/logo usaha, kapasitas maksimal garasi, jenis motor per
+                                    golongan, serta tarif dasar, per jam, menginap, dan denda.</p>
+                                <span class="j-value">Kebijakan usaha seragam untuk semua shift</span>
+                            </article>
+
+                            <article class="j-step">
+                                <span class="j-num">02</span>
+                                <h5>Kelola Akun Petugas</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Manajemen Akun</p>
+                                <p>Membuat akun petugas baru, memperbarui data akun, atau menonaktifkan akun petugas
+                                    yang sudah tidak aktif secara aman.</p>
+                                <span class="j-value">Kontrol akses terpisah di sisi server</span>
+                            </article>
+
+                            <article class="j-step">
+                                <span class="j-num">03</span>
+                                <h5>Evaluasi Laporan &amp; Jam Ramai</h5>
+                                <p class="j-touch"><strong>Touchpoint:</strong> Laporan Chart.js &amp; Ekspor</p>
+                                <p>Melihat pendapatan parkir vs denda, grafik jam sibuk masuk/keluar per hari–tahun,
+                                    lalu mengekspor laporan PDF atau CSV tanpa menunggu tutup.</p>
+                                <span class="j-value">Keputusan operasional berbasis data</span>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
+        hidden>
+        <div class="lightbox-dialog">
+            <button type="button" class="lightbox-close" id="close-lightbox" aria-label="Tutup pratinjau gambar">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
